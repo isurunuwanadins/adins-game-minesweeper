@@ -1,2 +1,7 @@
-# adins-game-minesweeper
-Minesweeper Classic Studio (game) — Managed by Adins CMS Studio
+# Minesweeper Classic Studio
+
+- Type: `game`
+- Slug: `minesweeper`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
