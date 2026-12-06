@@ -150,7 +150,7 @@ export default function MinesweeperPage() {
   const flagsUsed = grid.flat().filter((c) => c.flagged).length;
 
   return (
-    <div className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
+    <div className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
       <header className="h-[52px] shrink-0 bg-white dark:bg-[#111827] border-b border-[#E5E7EB] dark:border-slate-800 px-3 sm:px-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
           <Link
@@ -243,7 +243,7 @@ export default function MinesweeperPage() {
             </div>
           )}
 
-          <div className="p-3 sm:p-4 rounded-2xl bg-white dark:bg-[#111827] border border-[#E5E7EB] dark:border-slate-800 shadow-xl">
+          <div className="max-w-full overflow-x-auto p-3 sm:p-4 rounded-2xl bg-white dark:bg-[#111827] border border-[#E5E7EB] dark:border-slate-800 shadow-xl">
             <div className="grid gap-1" style={{ gridTemplateColumns: `repeat(${cfg.size}, minmax(0, 1fr))` }}>
               {grid.map((row, r) =>
                 row.map((cell, c) => (
